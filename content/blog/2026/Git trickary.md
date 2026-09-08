@@ -1,8 +1,9 @@
 ---
-title: Untitled
+title: Git trickary
 date: 2026-04-22T08:00:00
 tags:
   - blog/notes
+  - "#git"
 ---
 This is a list of git tricks I've found randomly on the Internet that could be helpful.
 

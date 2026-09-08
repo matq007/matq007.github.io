@@ -1,6 +1,6 @@
 ---
-title: "Untitled"
-date: "2026-04-22T08:00:00"
+title: Defuddle
+date: 2026-04-22T08:00:00
 tags:
   - blog/weblink
 ---
